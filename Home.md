@@ -87,6 +87,11 @@ Column
 Trend of Complaints over the years and months 
 
 barplot(CCbyM, main = "Trend of Complaints over the years", xlab = "Month and Year", ylab = "Number of complaints")
+
+
+<img width="633" alt="Screen Shot 2021-03-29 at 3 52 13 PM" src="https://user-images.githubusercontent.com/70450909/112891939-bb85a180-90a6-11eb-9eee-5a85c38a9803.png">
+
+
 ```
 
 
@@ -98,6 +103,9 @@ Column
 ```{r}
 #Thus we see that the highest number of complaints are in the credit reporting, credit repair services, or other personal consumer reports products section followed by Debt collection product, which itself is closely followed by Credit card or prepaid card.
 dotchart(CCbyPr, pch = 21, bg = "red", color = "black", lcolor = "black", xlab = "Complaints", main = "Complaints by Product")
+
+<img width="615" alt="Screen Shot 2021-03-29 at 3 52 35 PM" src="https://user-images.githubusercontent.com/70450909/112891993-c8a29080-90a6-11eb-9871-18985e6fe8e9.png">
+
 ```
 
 Column 
@@ -121,9 +129,14 @@ scale_fill_brewer(palette = "Set3")
 Tried to knit and didn’t work 
 
 ```
+<img width="628" alt="Screen Shot 2021-03-29 at 3 51 11 PM" src="https://user-images.githubusercontent.com/70450909/112891823-96912e80-90a6-11eb-9e3a-da357e622185.png">
+
 ```
 
 Tried pushing, pulling and committing 
 
 ```
+<img width="628" alt="Screen Shot 2021-03-29 at 3 51 44 PM" src="https://user-images.githubusercontent.com/70450909/112891892-aa3c9500-90a6-11eb-991f-921db227c5ec.png">
+<img width="631" alt="Screen Shot 2021-03-29 at 3 51 55 PM" src="https://user-images.githubusercontent.com/70450909/112891914-b0cb0c80-90a6-11eb-8aae-7fb992e9aaea.png">
+
 ```
