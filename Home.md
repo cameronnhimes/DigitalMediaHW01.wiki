@@ -87,7 +87,9 @@ Column
 Trend of Complaints over the years and months 
 
 barplot(CCbyM, main = "Trend of Complaints over the years", xlab = "Month and Year", ylab = "Number of complaints")
+```
 
+```
 
 <img width="633" alt="Screen Shot 2021-03-29 at 3 52 13 PM" src="https://user-images.githubusercontent.com/70450909/112891939-bb85a180-90a6-11eb-9eee-5a85c38a9803.png">
 
@@ -103,6 +105,9 @@ Column
 ```{r}
 #Thus we see that the highest number of complaints are in the credit reporting, credit repair services, or other personal consumer reports products section followed by Debt collection product, which itself is closely followed by Credit card or prepaid card.
 dotchart(CCbyPr, pch = 21, bg = "red", color = "black", lcolor = "black", xlab = "Complaints", main = "Complaints by Product")
+```
+
+```
 
 <img width="615" alt="Screen Shot 2021-03-29 at 3 52 35 PM" src="https://user-images.githubusercontent.com/70450909/112891993-c8a29080-90a6-11eb-9871-18985e6fe8e9.png">
 
